@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risky Aditiya | IT Support & Network Technician Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        tech: {
+                            dark: '#0B111E',
+                            card: '#151D30',
+                            accent: '#38BDF8',
+                            accentHover: '#0EA5E9',
+                            terminal: '#121B2D',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .font-mono-tech {
+            font-family: 'Fira Code', monospace;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B111E;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1F2937;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #38BDF8;
+        }
+    </style>
+</head>
+<body class="bg-tech-dark text-slate-100 min-h-screen selection:bg-tech-accent selection:text-tech-dark">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-tech-dark/85 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-tech-accent animate-pulse"></span>
+                    <span class="font-mono-tech font-bold text-lg tracking-wider text-tech-accent">RISKY_ADIT.sh</span>
+                </div>
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="#tentang" class="text-sm font-medium text-slate-300 hover:text-tech-accent transition-colors">Tentang</a>
+                    <a href="#kemampuan" class="text-sm font-medium text-slate-300 hover:text-tech-accent transition-colors">Keahlian</a>
+                    <a href="#proyek" class="text-sm font-medium text-slate-300 hover:text-tech-accent transition-colors">Proyek</a>
+                    <a href="#terminal" class="text-sm font-medium text-slate-300 hover:text-tech-accent transition-colors">Terminal</a>
+                    <a href="#kontak" class="px-4 py-2 text-sm font-semibold rounded-lg bg-tech-accent/10 text-tech-accent border border-tech-accent/30 hover:bg-tech-accent hover:text-tech-dark transition-all duration-300">Hubungi Saya</a>
+                </div>
+                <!-- Mobile Nav Button -->
+                <button onclick="toggleMobileMenu()" class="md:hidden p-2 text-slate-400 hover:text-slate-100 focus:outline-none">
+                    <svg id="menu-icon" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-tech-card border-b border-slate-800 px-4 pt-2 pb-4 space-y-1 transition-all duration-300">
+            <a href="#tentang" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-tech-accent">Tentang</a>
+            <a href="#kemampuan" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-tech-accent">Keahlian</a>
+            <a href="#proyek" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-tech-accent">Proyek</a>
+            <a href="#terminal" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-tech-accent">Terminal</a>
+            <a href="#kontak" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-md text-base font-medium text-center bg-tech-accent text-tech-dark font-bold">Hubungi Saya</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative overflow-hidden py-16 md:py-24 border-b border-slate-900">
+        <!-- Background Grid Effect -->
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#1e293b_1px,transparent_1px),linear-gradient(to_bottom,#1e293b_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-20"></div>
+        
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Area -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        Aktif Mencari Peluang Kerja (IT Support / Teknisi)
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
+                        Halo, Saya <span class="text-transparent bg-clip-text bg-gradient-to-r from-tech-accent to-blue-400">Risky Aditiya</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-400 leading-relaxed font-light">
+                        Lulusan SMK TKJ spesialisasi <strong class="text-slate-200 font-semibold">IT Support & Network Technician</strong>. Mahir dalam konfigurasi MikroTik, troubleshooting hardware, instalasi LAN, serta sistem operasi Linux (Armbian).
+                    </p>
+                    
+                    <!-- Action Buttons -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#proyek" class="px-6 py-3 font-semibold rounded-xl bg-tech-accent text-tech-dark hover:bg-tech-accentHover hover:shadow-lg hover:shadow-tech-accent/20 active:scale-95 transition-all duration-200">
+                            Lihat Proyek Saya
+                        </a>
+                        <a href="#kontak" class="px-6 py-3 font-semibold rounded-xl bg-slate-800 text-slate-200 border border-slate-700 hover:bg-slate-700 hover:text-white transition-all duration-200">
+                            Hubungi HRD Fast-track
+                        </a>
+                    </div>
+                    
+                    <!-- Quick Stats/Badges -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-3 text-xs text-slate-400 font-mono-tech pt-4">
+                        <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded-md">🛠️ Linux STB Deployer</span>
+                        <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded-md">🌐 MikroTik Winbox Config</span>
+                        <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded-md">🔌 LAN Installer</span>
+                    </div>
+                </div>
+
+                <!-- Graphic/Visual Card -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-sm bg-tech-card rounded-2xl border border-slate-800 p-6 shadow-2xl overflow-hidden group">
+                        <!-- Card Border Glow -->
+                        <div class="absolute -inset-0.5 bg-gradient-to-r from-tech-accent to-blue-500 rounded-2xl blur opacity-30 group-hover:opacity-50 transition duration-1000"></div>
+                        <div class="relative bg-tech-card rounded-2xl p-6 space-y-6">
+                            <!-- Header Info -->
+                            <div class="flex items-center gap-4">
+                                <div class="w-16 h-16 rounded-full bg-slate-800 border-2 border-tech-accent flex items-center justify-center overflow-hidden">
+                                    <!-- User Avatar SVG -->
+                                    <svg class="w-10 h-10 text-slate-400" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5-4-8-4z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg">Risky Aditiya</h3>
+                                    <p class="text-xs text-tech-accent font-mono-tech">Adipala, Cilacap, Jateng</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Profile Mini Bio -->
+                            <div class="border-t border-slate-800 pt-4 space-y-3 text-sm text-slate-400">
+                                <div class="flex justify-between">
+                                    <span>Pendidikan:</span>
+                                    <span class="text-slate-200 font-medium">SMK Al Munawwarah</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Jurusan:</span>
+                                    <span class="text-slate-200 font-medium">Teknik Komputer & Jaringan</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Pengalaman:</span>
+                                    <span class="text-slate-200 font-medium">PKL RoE Computer (4 Bln)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Status:</span>
+                                    <span class="text-emerald-400 font-semibold flex items-center gap-1">
+                                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                        Ready to Work
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- TENTANG & RINGKASAN -->
+    <section id="tentang" class="py-16 bg-slate-900/40 border-b border-slate-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-12">
+                <h2 class="text-3xl font-bold tracking-tight text-white">Tentang Saya</h2>
+                <div class="w-16 h-1 bg-tech-accent mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="bg-tech-card rounded-2xl border border-slate-800 p-8 shadow-xl max-w-4xl mx-auto">
+                <p class="text-slate-300 text-lg leading-relaxed text-center sm:text-left">
+                    Saya memiliki gairah yang kuat di bidang teknologi komputer dan infrastruktur jaringan. Selama menempuh pendidikan di <strong class="text-white">SMK Al Munawwarah</strong>, saya fokus mempelajari sistem administrasi jaringan serta hardware. Pengalaman praktik kerja lapangan (PKL) saya di <strong class="text-white">RoE Computer</strong> memberi saya kesempatan nyata untuk menyelesaikan berbagai masalah teknis secara cepat, mulai dari merakit komputer hingga menyusun konfigurasi jaringan dan server mini berbasis Linux.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8 pt-8 border-t border-slate-800 text-sm">
+                    <div class="flex items-start gap-3">
+                        <div class="p-2 bg-tech-accent/10 rounded-lg text-tech-accent mt-0.5">
+                            ⚡
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white mb-1">Praktis & Solutif</h4>
+                            <p class="text-slate-400">Terbiasa dengan penanganan hardware & jaringan di lapangan serta konfigurasi sistem jarak jauh (*remote*).</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="p-2 bg-tech-accent/10 rounded-lg text-tech-accent mt-0.5">
+                            🤝
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white mb-1">Komunikasi & Kolaborasi</h4>
+                            <p class="text-slate-400">Mudah beradaptasi dalam lingkungan tim kerja, disiplin waktu, dan memiliki semangat belajar yang sangat tinggi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEMAMPUAN / SKILLS -->
+    <section id="kemampuan" class="py-16 border-b border-slate-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-12">
+                <h2 class="text-3xl font-bold tracking-tight text-white">Keahlian & Kemampuan Teknis</h2>
+                <p class="text-slate-400">Kumpulan keahlian yang siap saya aplikasikan langsung di lingkungan kerja operasional IT perusahaan Anda.</p>
+                <div class="w-16 h-1 bg-tech-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1: Networking -->
+                <div class="bg-tech-card rounded-2xl border border-slate-800 p-6 hover:border-tech-accent/40 transition-all duration-300 shadow-lg">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="p-2.5 rounded-xl bg-blue-500/10 text-blue-400 text-xl">
+                            🌐
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Jaringan & Routing</h3>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Administrasi MikroTik via Winbox
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Konfigurasi VLAN & Manajemen IP
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Instalasi & Maintenance Kabel LAN
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Setup DHCP, NAT, & Routing Statis
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Crimping Kabel UTP RJ45
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Operating System & Cloud -->
+                <div class="bg-tech-card rounded-2xl border border-slate-800 p-6 hover:border-tech-accent/40 transition-all duration-300 shadow-lg">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="p-2.5 rounded-xl bg-purple-500/10 text-purple-400 text-xl">
+                            🐧
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Sistem Operasi & Server</h3>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Instalasi OS Linux (Armbian/Debian)
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Remote Access via SSH Terminal
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Virtualisasi Server menggunakan VMware
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Pengelolaan File System & Hak Akses
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Monitoring Server berkala
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Support & Hardware -->
+                <div class="bg-tech-card rounded-2xl border border-slate-800 p-6 hover:border-tech-accent/40 transition-all duration-300 shadow-lg">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="p-2.5 rounded-xl bg-amber-500/10 text-amber-400 text-xl">
+                            🛠️
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Hardware & Troubleshooting</h3>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Diagnosis Kerusakan PC & Laptop
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Perakitan dan Upgrade PC/Komponen
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Instalasi Sistem Operasi & Driver
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Remote Support (AnyDesk/RDP)
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-tech-accent">✔</span> Microsoft Office & Sistem Pendukung
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYEK PILIHAN -->
+    <section id="proyek" class="py-16 bg-slate-900/40 border-b border-slate-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-12">
+                <h2 class="text-3xl font-bold tracking-tight text-white">Proyek Pilihan & Bukti Kerja</h2>
+                <p class="text-slate-400">Beberapa proyek teknis nyata yang berhasil saya bangun dan selesaikan selama sekolah dan magang.</p>
+                <div class="w-16 h-1 bg-tech-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="space-y-12 max-w-5xl mx-auto">
+                <!-- Project 1: STB Server -->
+                <div class="bg-tech-card rounded-2xl border border-slate-800 overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-12">
+                    <div class="lg:col-span-5 bg-slate-950 p-6 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-slate-800">
+                        <div class="space-y-3">
+                            <span class="text-xs font-mono-tech text-tech-accent bg-tech-accent/10 px-2.5 py-1 rounded-full uppercase">Sistem Operasi</span>
+                            <h3 class="text-xl font-bold text-white">Instalasi Armbian Linux pada STB B860H</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Memanfaatkan ulang perangkat STB Android (B860H) yang sudah tidak terpakai menjadi server mini berbasis Linux Armbian yang hemat daya.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-4">
+                            <span class="bg-slate-900 border border-slate-800 text-xs px-2 py-1 rounded text-slate-300">STB Android</span>
+                            <span class="bg-slate-900 border border-slate-800 text-xs px-2 py-1 rounded text-slate-300">Linux Armbian</span>
+                            <span class="bg-slate-900 border border-slate-800 text-xs px-2 py-1 rounded text-slate-300">SSH Server</span>
+                        </div>
+                    </div>
+                    <!-- Interactive Visual/Diagram for Project 1 -->
+                    <div class="lg:col-span-7 p-6 flex items-center justify-center bg-tech-terminal/50">
+                        <div class="w-full max-w-md border border-slate-800 bg-slate-950 rounded-xl p-4 font-mono-tech text-xs text-slate-300 shadow-inner">
+                            <div class="flex items-center justify-between border-b border-slate-800 pb-2 mb-3">
+                                <span class="text-emerald-400">● status: Active</span>
+                                <span class="text-slate-500">STB_Server_B860H</span>
+                            </div>
+                            <div class="space-y-1">
+                                <p class="text-slate-500"># System Information</p>
+                                <p><span class="text-tech-accent">OS:</span> Armbian 23.05 Bullseye (Linux 5.15.y)</p>
+                                <p><span class="text-tech-accent">Uptime:</span> 12 days, 4 hours, 32 mins</p>
+                                <p><span class="text-tech-accent">IP Address:</span> 192.168.100.150 (Static)</p>
+                                <p><span class="text-tech-accent">Active Port:</span> 22 (SSH Open), 80 (HTTP Open)</p>
+                                <div class="mt-4 p-2 bg-slate-900 border border-slate-800 text-emerald-400 rounded">
+                                    $ ssh root@192.168.100.150<br>
+                                    Connection established. Welcome to Armbian!
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: MikroTik LAN -->
+                <div class="bg-tech-card rounded-2xl border border-slate-800 overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-12">
+                    <div class="lg:col-span-5 bg-slate-950 p-6 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-slate-800">
+                        <div class="space-y-3">
+                            <span class="text-xs font-mono-tech text-tech-accent bg-tech-accent/10 px-2.5 py-1 rounded-full uppercase">Jaringan Komputer</span>
+                            <h3 class="text-xl font-bold text-white">Setup Jaringan LAN & MikroTik</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Merancang, melakukan pengkabelan, serta melakukan konfigurasi router MikroTik untuk pembagian segmen IP (DHCP), manajemen bandwidth, dan pembatasan hak akses jaringan lokal.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-4">
+                            <span class="bg-slate-900 border border-slate-800 text-xs px-2 py-1 rounded text-slate-300">RouterBOARD</span>
+                            <span class="bg-slate-900 border border-slate-800 text-xs px-2 py-1 rounded text-slate-300">DHCP Server</span>
+                            <span class="bg-slate-900 border border-slate-800 text-xs px-2 py-1 rounded text-slate-300">VLAN Config</span>
+                        </div>
+                    </div>
+                    <!-- Diagram for Project 2 -->
+                    <div class="lg:col-span-7 p-6 flex items-center justify-center bg-tech-terminal/50">
+                        <div class="w-full max-w-md p-4 bg-slate-950 rounded-xl border border-slate-800 text-sm">
+                            <div class="text-center font-bold text-slate-200 mb-4 pb-2 border-b border-slate-800">Topologi Jaringan Lokal</div>
+                            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono-tech">
+                                <div class="p-2 border border-blue-500/30 bg-blue-500/10 rounded-md text-center w-full sm:w-28 text-slate-300">
+                                    <div class="font-bold text-blue-400">[ ISP ]</div>
+                                    <span>Internet</span>
+                                </div>
+                                <div class="text-slate-500 text-center select-none">⬇</div>
+                                <div class="p-2 border border-amber-500/30 bg-amber-500/10 rounded-md text-center w-full sm:w-28 text-slate-300">
+                                    <div class="font-bold text-amber-400">[ MIKROTIK ]</div>
+                                    <span>Router Core</span>
+                                    <span class="block text-[10px] text-slate-500">IP: 192.168.10.1</span>
+                                </div>
+                                <div class="text-slate-500 text-center select-none">⬇</div>
+                                <div class="p-2 border border-emerald-500/30 bg-emerald-500/10 rounded-md text-center w-full sm:w-28 text-slate-300">
+                                    <div class="font-bold text-emerald-400">[ LAN SWITCH ]</div>
+                                    <span>Kabel UTP/Cat6</span>
+                                    <span class="block text-[10px] text-slate-500">DHCP: Auto-Assign</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Troubleshooting Hardware -->
+                <div class="bg-tech-card rounded-2xl border border-slate-800 overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-12">
+                    <div class="lg:col-span-5 bg-slate-950 p-6 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-slate-800">
+                        <div class="space-y-3">
+                            <span class="text-xs font-mono-tech text-tech-accent bg-tech-accent/10 px-2.5 py-1 rounded-full uppercase">Hardware Maintenance</span>
+                            <h3 class="text-xl font-bold text-white">Troubleshooting PC & Laptop harian</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Pengalaman langsung mendiagnosis masalah kelistrikan komputer, perbaikan instalasi Windows/Linux, penggantian periferal (SSD, RAM, Keyboard, Fan), serta optimalisasi sistem.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-4">
+                            <span class="bg-slate-900 border border-slate-800 text-xs px-2 py-1 rounded text-slate-300">PC Assembly</span>
+                            <span class="bg-slate-900 border border-slate-800 text-xs px-2 py-1 rounded text-slate-300">Hardware Diagnostic</span>
+                            <span class="bg-slate-900 border border-slate-800 text-xs px-2 py-1 rounded text-slate-300">System Optimization</span>
+                        </div>
+                    </div>
+                    <!-- Display for Project 3 -->
+                    <div class="lg:col-span-7 p-6 flex items-center justify-center bg-tech-terminal/50">
+                        <div class="w-full max-w-md bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono-tech">
+                            <div class="text-white font-bold border-b border-slate-800 pb-2 mb-3">Prosedur Standard Troubleshooting Kami:</div>
+                            <ol class="space-y-2 text-slate-400">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-tech-accent">1.</span>
+                                    <span><strong>Pemeriksaan Kelistrikan:</strong> Deteksi kestabilan Power Supply Unit (PSU) dan baterai CMOS.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-tech-accent">2.</span>
+                                    <span><strong>Pengecekan Komponen:</strong> Tes modul RAM dengan mem-bersihkan pin kuningan, uji S.M.A.R.T pada penyimpanan (SSD/HDD).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-tech-accent">3.</span>
+                                    <span><strong>Verifikasi Sistem:</strong> Re-install OS jika terjadi korup, instalasi driver orisinal pendukung agar hardware berjalan prima.</span>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TERMINAL INTERAKTIF (FITUR UNGGULAN) -->
+    <section id="terminal" class="py-16 border-b border-slate-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-8">
+                <h2 class="text-3xl font-bold tracking-tight text-white">Uji Kemampuan Melalui Terminal</h2>
+                <p class="text-slate-400">Tunjukkan keahlian perintah Linux Anda! Silakan klik tombol perintah cepat atau ketik langsung perintah Linux di terminal tiruan ini untuk melihat informasi dan portofolio saya.</p>
+                <div class="w-16 h-1 bg-tech-accent mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Terminal Widget -->
+            <div class="max-w-3xl mx-auto bg-tech-terminal border border-slate-800 rounded-xl shadow-2xl overflow-hidden">
+                <!-- Terminal Header -->
+                <div class="bg-slate-950 px-4 py-3 flex items-center justify-between border-b border-slate-800/60">
+                    <div class="flex items-center gap-1.5">
+                        <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                        <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                        <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                    </div>
+                    <span class="text-xs font-mono-tech text-slate-500">guest@risky-desktop: ~</span>
+                    <span class="w-4 h-4"></span>
+                </div>
+                <!-- Terminal Body -->
+                <div id="terminal-body" class="p-6 h-80 overflow-y-auto font-mono-tech text-sm text-slate-300 space-y-3">
+                    <div class="text-slate-500">Selamat datang di Terminal Portofolio Risky Aditiya.</div>
+                    <div class="text-slate-500">Ketik <span class="text-tech-accent">help</span> untuk melihat daftar perintah yang didukung atau klik salah satu perintah cepat di bawah.</div>
+                    <div id="terminal-output" class="space-y-2"></div>
+                    <!-- Terminal Prompt Line -->
+                    <div class="flex items-center gap-2">
+                        <span class="text-emerald-400 font-bold">risky@visitor:~$</span>
+                        <input type="text" id="terminal-input" class="bg-transparent text-slate-200 border-none outline-none focus:ring-0 flex-1" placeholder="ketik di sini..." autofocus autocomplete="off">
+                    </div>
+                </div>
+                <!-- Terminal Quick Commands Buttons -->
+                <div class="bg-slate-950 p-4 border-t border-slate-800 flex flex-wrap gap-2 justify-center">
+                    <button onclick="runQuickCommand('neofetch')" class="px-3 py-1 bg-slate-900 border border-slate-800 text-xs rounded font-mono-tech text-tech-accent hover:bg-tech-accent hover:text-tech-dark transition duration-200">neofetch</button>
+                    <button onclick="runQuickCommand('about')" class="px-3 py-1 bg-slate-900 border border-slate-800 text-xs rounded font-mono-tech text-tech-accent hover:bg-tech-accent hover:text-tech-dark transition duration-200">cat tentang.txt</button>
+                    <button onclick="runQuickCommand('skills')" class="px-3 py-1 bg-slate-900 border border-slate-800 text-xs rounded font-mono-tech text-tech-accent hover:bg-tech-accent hover:text-tech-dark transition duration-200">sh kemampuan.sh</button>
+                    <button onclick="runQuickCommand('ping')" class="px-3 py-1 bg-slate-900 border border-slate-800 text-xs rounded font-mono-tech text-tech-accent hover:bg-tech-accent hover:text-tech-dark transition duration-200">ping 8.8.8.8</button>
+                    <button onclick="runQuickCommand('clear')" class="px-3 py-1 bg-slate-900 border border-slate-800 text-xs rounded font-mono-tech text-slate-500 hover:bg-red-500 hover:text-white transition duration-200">clear</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK / HUBUNGI SAYA -->
+    <section id="kontak" class="py-16 bg-slate-900/40">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-12">
+                <h2 class="text-3xl font-bold tracking-tight text-white">Hubungi Saya</h2>
+                <p class="text-slate-400">Tertarik untuk merekrut saya? Jangan ragu untuk langsung menghubungi kontak resmi saya di bawah ini.</p>
+                <div class="w-16 h-1 bg-tech-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="max-w-lg mx-auto bg-tech-card rounded-2xl border border-slate-800 p-6 shadow-xl space-y-6">
+                <!-- Toast Message Copy Alert -->
+                <div id="copy-toast" class="hidden text-center bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 p-2.5 rounded-lg text-sm font-semibold">
+                    Salin berhasil! Info siap digunakan.
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Phone Contact -->
+                    <div class="flex items-center justify-between p-4 bg-slate-950 rounded-xl border border-slate-900">
+                        <div class="flex items-center gap-3">
+                            <span class="text-xl">📞</span>
+                            <div>
+                                <p class="text-xs text-slate-500 uppercase font-semibold">Nomor WhatsApp</p>
+                                <p class="text-sm font-semibold text-slate-200" id="raw-phone">085726733202</p>
+                            </div>
+                        </div>
+                        <button onclick="copyToClipboard('085726733202')" class="text-xs bg-slate-900 border border-slate-800 px-3 py-1.5 rounded-lg text-tech-accent hover:bg-tech-accent hover:text-tech-dark transition font-semibold">Salin No</button>
+                    </div>
+
+                    <!-- Email Contact -->
+                    <div class="flex items-center justify-between p-4 bg-slate-950 rounded-xl border border-slate-900">
+                        <div class="flex items-center gap-3">
+                            <span class="text-xl">📧</span>
+                            <div>
+                                <p class="text-xs text-slate-500 uppercase font-semibold">Alamat Email</p>
+                                <p class="text-sm font-semibold text-slate-200" id="raw-email">riskyadit1190@gmail.com</p>
+                            </div>
+                        </div>
+                        <button onclick="copyToClipboard('riskyadit1190@gmail.com')" class="text-xs bg-slate-900 border border-slate-800 px-3 py-1.5 rounded-lg text-tech-accent hover:bg-tech-accent hover:text-tech-dark transition font-semibold">Salin Email</button>
+                    </div>
+
+                    <!-- Location Contact -->
+                    <div class="flex items-center gap-3 p-4 bg-slate-950 rounded-xl border border-slate-900">
+                        <span class="text-xl">📍</span>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-semibold">Lokasi Domisili</p>
+                            <p class="text-sm font-semibold text-slate-200">Adipala, Cilacap, Jawa Tengah</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action Email Generator -->
+                <a href="mailto:riskyadit1190@gmail.com?subject=Tawaran%20Kerja%20IT%20Support%20-%20Risky%20Aditiya" class="block text-center w-full py-3 bg-tech-accent text-tech-dark font-bold rounded-xl hover:bg-tech-accentHover transition active:scale-95 duration-200">
+                    Kirim Penawaran via Email Langsung
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 py-8 border-t border-slate-900 text-center text-xs text-slate-500 font-mono-tech">
+        <p>© 2026 Risky Aditiya. All Rights Reserved.</p>
+        <p class="mt-1">Dibuat khusus sebagai Portofolio Kompetensi IT Support & Networking.</p>
+    </footer>
+
+    <!-- INTERACTIVE TERMINAL & BEHAVIOR SCRIPT -->
+    <script>
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Copy Clipboard Fallback Mechanism as required by guidelines
+        function copyToClipboard(text) {
+            const tempInput = document.createElement("input");
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+            
+            // Show alert/toast
+            const toast = document.getElementById('copy-toast');
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3000);
+        }
+
+        // Terminal Interactive System
+        const terminalInput = document.getElementById('terminal-input');
+        const terminalOutput = document.getElementById('terminal-output');
+        const terminalBody = document.getElementById('terminal-body');
+
+        const commands = {
+            help: `Daftar perintah yang tersedia:<br>
+            - <span class="text-tech-accent">neofetch</span>: Informasi profil dan spesifikasi sistem saya.<br>
+            - <span class="text-tech-accent">about</span>: Tentang kepribadian dan tujuan karir saya.<br>
+            - <span class="text-tech-accent">skills</span>: Daftar keahlian teknis TKJ saya.<br>
+            - <span class="text-tech-accent">ping</span>: Cek latency dan jaringan.<br>
+            - <span class="text-tech-accent">clear</span>: Membersihkan layar terminal.`,
+            
+            neofetch: `<div class="flex gap-4 items-center">
+                <div class="text-tech-accent hidden sm:block leading-none font-bold text-center">
+                    /\<br>
+                   /  \<br>
+                  / /\ \<br>
+                 / /  \ \<br>
+                /_/    \_\\
+                </div>
+                <div class="text-xs">
+                    <span class="text-tech-accent font-bold">risky@smk-almunawwarah</span><br>
+                    -------------------------<br>
+                    <span class="text-tech-accent">OS:</span> SMK Al Munawwarah TKJ Grad-2026<br>
+                    <span class="text-tech-accent">Host:</span> Adipala, Cilacap, Jateng<br>
+                    <span class="text-tech-accent">Kernel:</span> Armbian Linux STB Build<br>
+                    <span class="text-tech-accent">Shell:</span> bash 5.1.16 (MikroTik Core Edition)<br>
+                    <span class="text-tech-accent">Terminal:</span> Winbox / SSH Port 22<br>
+                    <span class="text-tech-accent">Experience:</span> 4 Months PKL at RoE Computer
+                </div>
+            </div>`,
+
+            about: `Risky Aditiya adalah seorang lulusan baru SMK Al Munawwarah jurusan TKJ. Menyukai tantangan di lapangan baik itu menangani masalah hardware komputer server maupun instalasi kabel data jaringan agar terlihat rapi dan fungsional. Berkomitmen tinggi untuk terus meningkatkan keahlian di bidang IT.`,
+
+            skills: `Keahlian Utama TKJ Risky Aditiya:<br>
+            - <span class="text-amber-400">[OS]</span> Linux Armbian, Debian, SSH Remote, VMware Virtualization.<br>
+            - <span class="text-blue-400">[NET]</span> MikroTik Setup, IP Management, DHCP, Routing, LAN Installation, Crimping RJ45.<br>
+            - <span class="text-emerald-400">[HARDWARE]</span> Laptop & PC Maintenance, Troubleshooting Hardware & System.`,
+
+            ping: `PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.<br>
+            64 bytes from 8.8.8.8: icmp_seq=1 ttl=118 time=12.4 ms<br>
+            64 bytes from 8.8.8.8: icmp_seq=2 ttl=118 time=10.1 ms<br>
+            64 bytes from 8.8.8.8: icmp_seq=3 ttl=118 time=11.5 ms<br>
+            --- 8.8.8.8 ping statistics ---<br>
+            3 packets transmitted, 3 received, 0% packet loss, time 2003ms<br>
+            rtt min/avg/max/mdev = 10.12/11.34/12.42 ms`
+        };
+
+        // Command processing logic
+        function processCommand(cmdText) {
+            const cleanCmd = cmdText.trim().toLowerCase();
+            let response = "";
+
+            if (cleanCmd === "") return;
+
+            if (cleanCmd === "clear") {
+                terminalOutput.innerHTML = "";
+                return;
+            }
+
+            if (cleanCmd === "cat tentang.txt" || cleanCmd === "cat tentang") {
+                response = commands.about;
+            } else if (cleanCmd === "sh kemampuan.sh" || cleanCmd === "sh kemampuan") {
+                response = commands.skills;
+            } else if (commands[cleanCmd]) {
+                response = commands[cleanCmd];
+            } else {
+                response = `bash: perintah tidak ditemukan: '${cmdText}'. Ketik <span class="text-tech-accent">help</span> untuk daftar perintah.`;
+            }
+
+            // Append command & response to terminal body
+            const newLine = document.createElement('div');
+            newLine.innerHTML = `<span class="text-emerald-400 font-bold">risky@visitor:~$</span> <span class="text-slate-200">${cmdText}</span>`;
+            terminalOutput.appendChild(newLine);
+
+            const resultLine = document.createElement('div');
+            resultLine.innerHTML = response;
+            terminalOutput.appendChild(resultLine);
+
+            // Auto scroll to bottom
+            terminalBody.scrollTop = terminalBody.scrollHeight;
+        }
+
+        // Quick button click command helper
+        function runQuickCommand(cmd) {
+            let actualCmd = cmd;
+            if (cmd === 'about') actualCmd = 'cat tentang.txt';
+            if (cmd === 'skills') actualCmd = 'sh kemampuan.sh';
+            processCommand(actualCmd);
+        }
+
+        // Listening to terminal input enter key
+        terminalInput.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter') {
+                const value = terminalInput.value;
+                processCommand(value);
+                terminalInput.value = ""; // clear input
+            }
+        });
+    </script>
+</body>
+  </html>
